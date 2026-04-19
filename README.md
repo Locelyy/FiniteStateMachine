@@ -6,7 +6,7 @@ Anggota Kelompok 5:
 - Safa Mashita (5025241022)
 - Acquirell Kriswanto (5025241035)
 
-Program ini dibuat untuk memenuhi tugas mata kuliah Teori Bahasa dan Otomata.
+Program ini dibuat untuk memenuhi *Praktikum PPT 3* pada kelas *Otomata A*.
 Tujuan dari program ini adalah untuk membantu memahami konsep Finite State Machine (FSM) dalam menentukan apakah suatu string termasuk dalam bahasa formal tertentu.
 
 ### Program ini memeriksa apakah sebuah string biner termasuk dalam bahasa:
